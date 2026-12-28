@@ -17,7 +17,16 @@ PowerStateBench measures how well a model can identify an electrical state from 
 
 ## Install
 
-Use Python 3.10 in a fresh virtual environment. From the software repository, install the package with the optional raw-data and local MCP dependencies. The base install requires only NumPy, pandas and PyArrow. Keep Python assertions enabled.
+Install the [versioned wheel](https://github.com/sethGu/PowerStateBench/releases/tag/v0.2.0rc1) in a fresh Python 3.10 environment.
+
+```sh
+python -m pip install "https://github.com/sethGu/PowerStateBench/releases/download/v0.2.0rc1/powerstatebench-0.2.0rc1-py3-none-any.whl#sha256=cb72ac2de81abd519b2d0036c026f4c8a3588c7bd8e583c8dff88ac8b7d9da18"
+powerstatebench --version
+powerstatebench list
+powerstatebench generate --help
+```
+
+To work from the source repository, install the package with the optional raw-data and local MCP dependencies. The base install requires only NumPy, pandas and PyArrow. Keep Python assertions enabled.
 
 ```sh
 python -m pip install ".[recipes,mcp]"
@@ -25,7 +34,24 @@ powerstatebench --version
 powerstatebench list
 ```
 
-See [release notes](docs/RELEASE.md) for scope and citation. Use the three supplied ZIPs with their verified SHA-256 files, or place the matching complete Parquet folders side by side under data. [Installation commands](docs/BUILD.md) include exact digests. The wheel contains software only.
+## Datasets
+
+| Collection | Hugging Face |
+| --- | --- |
+| Core | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-core/tree/v0.2.0rc1) |
+| Australia | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-australia/tree/v0.2.0rc1) |
+| Urban | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-urban/tree/v0.2.0rc1) |
+
+With the Hugging Face CLI installed, download each complete snapshot into its own folder.
+
+```sh
+hf download gujunquan/powerstatebench-core --repo-type dataset --revision v0.2.0rc1 --local-dir data/core
+hf download gujunquan/powerstatebench-australia --repo-type dataset --revision v0.2.0rc1 --local-dir data/australia
+hf download gujunquan/powerstatebench-urban --repo-type dataset --revision v0.2.0rc1 --local-dir data/urban
+powerstatebench --data data verify
+```
+
+See [release notes](docs/RELEASE.md) for scope and citation. Use the three versioned ZIPs with their verified SHA-256 files, or place the matching complete Parquet folders side by side under data. [Installation commands](docs/BUILD.md) include exact digests. The wheel contains software only.
 
 | Component | Coverage | Terms |
 | --- | --- | --- |
@@ -64,4 +90,4 @@ Test labels are included for reproducible scoring. Use only inputs from the name
 
 This research resource is unsuitable for operational protection, switching or billing decisions. Report each task, component version, grouping and observation condition separately. No global score combines unlike units.
 
-Junquan Gu is the proposed software author and dataset compiler. See CITATION.cff. The proposed MIT license covers original software. Cite all upstream datasets used and retain their individual terms and notices. No endorsement is implied. [Docker and local MCP](docs/RUNTIME.md) are optional.
+Junquan Gu is the software author and dataset compiler. See CITATION.cff. The MIT license covers original software. Cite all upstream datasets used and retain their individual terms and notices. No endorsement is implied. [Docker and local MCP](docs/RUNTIME.md) are optional.
