@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: PowerStateBench
+message: "Cite the software, the specific data release and upstream datasets used."
+type: software
+authors:
+  - family-names: Gu
+    given-names: Junquan
+version: "0.2.0rc1"
+license: MIT

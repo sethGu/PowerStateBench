@@ -1,0 +1,26 @@
+{
+  "Cfit": {
+    "labels": "88fd5dc62865bc635114cf3ad4296f75e2778ac9fa427dc23667397ff63d3cec",
+    "phasors": "dd6b343af83bd991b2eac822e2ad1e4c317c70b586d4295e03eb86d1ff4524fe"
+  },
+  "Cval": {
+    "labels": "aa28d674ad1ba27edeb49d07bcf4084d2dac62eafa0e728a1be3dd24a32c3374",
+    "phasors": "828350f48ee9ae9f5062545570a28f1cca7275d6fda7d287bd0d1bf7b6e76da9"
+  },
+  "Cout": {
+    "labels": "d3dfb3234397eab5ae4fc2565974b945d916e96c56b2d002fa392ac0c55f281d",
+    "phasors": "fa62099e62ebdd34fd097e246cf761a596797079c0750cdaee0666ac0e78929f"
+  },
+  "Dfit": {
+    "labels": "53bc41bfb013a56117b90e8aa0c7daccef3ce86f0ea3c5ba2fdee21aacdd3338",
+    "phasors": "eccf1a7071bd60fb51de12f226e2750c215c1b2154d6e51790bb7e1cd032aafb"
+  },
+  "Dval": {
+    "labels": "1888499a9a13404a2423ca5eb334598bd9ddeaf23690ec3fda80d478dd142b61",
+    "phasors": "07451c0b3389551daf2b37928acf9280978c65c90e12778e3619a5288f89dd9e"
+  },
+  "Dout": {
+    "labels": "308b3dcaa9ee09f82ca081f19570bfded26e0be4ec9eed8e58751cc776c9b28a",
+    "phasors": "3c1e93ce09e2abcbe2c014cdcaa10741671a2b33a5d7f3bbc133376fbdfbf36f"
+  }
+}

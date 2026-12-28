@@ -1,0 +1,9 @@
+**
+!pyproject.toml
+!requirements*.txt
+!README.md
+!LICENSE
+!src/
+!src/powerstatebench/
+!src/powerstatebench/*.py
+!src/powerstatebench/*.json

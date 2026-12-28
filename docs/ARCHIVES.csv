@@ -1,0 +1,4 @@
+component,version,archive,bytes,sha256,member_count,member_bytes
+core,0.2.0rc1,powerstatebench-core-0.2.0rc1.zip,169627613,d5c673ad47cc796414486c3d4d1c2d063498afe26612bdf3e4b63a1518e2683c,85,171586301
+australia,0.2.0rc1,powerstatebench-australia-0.2.0rc1.zip,108812925,81ee231116855f93ed93da68cd4d7d5bf4e94646c5270bbd04052d6035497db3,25,114578629
+urban,0.2.0rc1,powerstatebench-urban-0.2.0rc1.zip,47972496,ab73c609b0791953e918ea561b2f3eeb1bb67544a69935115158a83e3a1ca9f7,38,48236140

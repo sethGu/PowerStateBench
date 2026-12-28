@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powerstatebench"
+version = "0.2.0rc1"
+description = "Retrospective electrical state inference with explicit observation limits"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Junquan Gu"}]
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26,<2.3", "pyarrow>=17,<21", "pandas>=2.2,<2.4"]
+keywords = ["power systems", "benchmark", "partial observations"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.26,<2"]
+recipes = ["scipy>=1.14,<1.16"]
+
+[project.scripts]
+powerstatebench = "powerstatebench.cli:main"
+powerstatebench-mcp = "powerstatebench.mcp_server:main"
+
+[tool.setuptools.package-data]
+powerstatebench = ["*.json"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100

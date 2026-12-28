@@ -1,0 +1,16 @@
+.venv/
+.env*
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.whl
+*.zip
+*.parquet
+*.npy
+*.npz
+data/
+raw/
+internal/
+.ruff_cache/
+*.log

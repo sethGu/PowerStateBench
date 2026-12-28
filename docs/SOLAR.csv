@@ -1,0 +1,49 @@
+column,name,unit,definition,q6_early_column
+0,net,kWh,net energy at target interval,0
+1,cap,kWp,PV nameplate capacity,1
+2,hour,h,standard time at interval midpoint,2
+3,weekday,integer,Monday is zero,3
+4,doy,day,day of year from one,4
+5,lat,°,postal area median or region latitude,5
+6,lon,°,postal area median or region longitude,6
+7,sun,1,sine of solar elevation,7
+8,temp,°C,air temperature at two metres,-1
+9,cloud,%,cloud cover,-1
+10,ghi,W/m²,global shortwave irradiance,-1
+11,diffuse,W/m²,diffuse irradiance,-1
+12,prior_rad,W/m²,previous hourly irradiance,-1
+13,next_rad,W/m²,following hourly irradiance,-1
+14,wxpv,kWh,irradiance times capacity divided by 2000,-1
+15,wxload,kWh,net plus weather PV estimate,-1
+16,median,kWh,previous 28 days same-slot median,8
+17,p10,kWh,previous 28 days same-slot P10,9
+18,p90,kWh,previous 28 days same-slot P90,10
+19,day_med,kWh,current day median,-1
+20,bottom,kWh,current day minimum,-1
+21,night,kWh,first nine slots median,11
+22,night90,kWh,first nine slots P90,12
+23,eve,kWh,slots 38 through 44 median,-1
+24,prior_min,kWh,prior 28 days same-slot minimum,13
+25,prior_floor,kWh,median of prior daily minima over slots 10 through 33,14
+26,l1,kWh,net at lag 1,-1
+27,r1,kWh,net at lead 1,-1
+28,min1,kWh,net minimum within plus or minus 1 slots,-1
+29,delta1,kWh,net minus mean at lag and lead 1,-1
+30,l2,kWh,net at lag 2,-1
+31,r2,kWh,net at lead 2,-1
+32,min2,kWh,net minimum within plus or minus 2 slots,-1
+33,delta2,kWh,net minus mean at lag and lead 2,-1
+34,l3,kWh,net at lag 3,-1
+35,r3,kWh,net at lead 3,-1
+36,min3,kWh,net minimum within plus or minus 3 slots,-1
+37,delta3,kWh,net minus mean at lag and lead 3,-1
+38,l6,kWh,net at lag 6,-1
+39,r6,kWh,net at lead 6,-1
+40,min6,kWh,net minimum within plus or minus 6 slots,-1
+41,delta6,kWh,net minus mean at lag and lead 6,-1
+42,l12,kWh,net at lag 12,-1
+43,r12,kWh,net at lead 12,-1
+44,min12,kWh,net minimum within plus or minus 12 slots,-1
+45,delta12,kWh,net minus mean at lag and lead 12,-1
+46,prev1,kWh,previous day same slot or prior median,15
+47,prev7,kWh,seven days earlier same slot or prior median,16

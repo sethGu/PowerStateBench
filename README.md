@@ -1,0 +1,67 @@
+# PowerStateBench
+
+**Release candidate 0.2.0rc1** · Electrical state inference from limited observations
+
+PowerStateBench measures how well a model can identify an electrical state from the observations available to it. The benchmark spans laboratory appliances, household energy and simulated distribution networks. It also measures the value of requesting another reading before knowing what that reading will show.
+
+| Task | Observable input | Prediction and principal measure |
+| --- | --- | --- |
+| Q1 | Supply current, trailing 20 or 100 ms | Loaded voltage drop, device-averaged balanced accuracy, recall and false alarms |
+| Q2 | Aggregate power and cyclic time | Laundry vs dishwasher, household-averaged recall and false alarms |
+| Q3 | Offline net energy, calendar, capacity, history and reanalysis | Gross demand in kWh, household MAE and paired error |
+| Q4 | Two stations and a nominal graph | Ground-fault zone, six-class mean recall |
+| Q5 | Three stages and a known first contact | Continue inspection and locate the second point, distance errors and extra trips |
+| Q6 | Early household information | Request another observation, net error reduction and request rate |
+
+[Task cards](docs/TASKS.md) · [API, splits and scores](docs/USAGE.md) · [Field dictionary](docs/FIELDS.md) · [Solar columns](docs/SOLAR.csv) · [Build and simulation](docs/BUILD.md) · [Attribution](docs/SOURCES.md) · [Archive checksums](docs/ARCHIVES.csv)
+
+## Install
+
+Use Python 3.10 in a fresh virtual environment. From the software repository, install the package with the optional raw-data and local MCP dependencies. The base install requires only NumPy, pandas and PyArrow. Keep Python assertions enabled.
+
+```sh
+python -m pip install ".[recipes,mcp]"
+powerstatebench --version
+powerstatebench list
+```
+
+See [release notes](docs/RELEASE.md) for scope and citation. Use the three supplied ZIPs with their verified SHA-256 files, or place the matching complete Parquet folders side by side under data. [Installation commands](docs/BUILD.md) include exact digests. The wheel contains software only.
+
+| Component | Coverage | Terms |
+| --- | --- | --- |
+| core | Q1, Q2, German and Portuguese Q3, A/B of Q4 and Q5, household Q6 | CC BY 4.0 |
+| australia | Australian Q3 and Q6 solar waiting | Ausgrid CC BY 3.0 Australia, other contributions CC BY 4.0 |
+| urban | Reconstructed Q4 E and Q5 E/F | ODbL 1.0 and DbCL 1.0 |
+
+Annual gross-meter records in Australia support reconstruction of the net signal. German and Portuguese demand labels combine net exchange and PV. Q1 has an electrical voltage-drop proxy. Neither Q4 nor Q5 contains field incident outcomes. Q4 C/D require local case files. E is a separate reconstruction without a historical input fingerprint.
+
+## Read and score
+
+```sh
+powerstatebench --data data verify
+powerstatebench --data data read Q6p test --region DE --fold 0
+powerstatebench --data data score Q4 --view A --reference
+powerstatebench --data data score Q3 --view DE --policy half --reference
+python tests/replay.py data
+```
+
+```python
+from powerstatebench import Dataset
+import numpy as np
+
+db = Dataset("data")
+db.verify()
+positions, obs = db.inputs("Q4", "out", line="A")
+assert obs["phasors"].shape == (4800, 2, 2, 2, 3)
+prediction = np.zeros(len(positions), dtype=int)
+print(db.score("Q4", prediction, "A"))  # constant prediction, 800 correct
+print(db.score("Q4", db.reference("Q4", "A"), "A"))  # archived, 4069 correct
+```
+
+Test labels are included for reproducible scoring. Use only inputs from the named view. Keep training, calibration and evaluation groups separate. The score replay uses saved predictions and does not train models. The default historical German replay uses fine-resolution information. Use the half policy for the standard input comparison. A new blind evaluation would require disjoint unseen groups, private answers, controlled access to later readings and a fixed submission policy.
+
+## Scope and credit
+
+This research resource is unsuitable for operational protection, switching or billing decisions. Report each task, component version, grouping and observation condition separately. No global score combines unlike units.
+
+Junquan Gu is the proposed software author and dataset compiler. See CITATION.cff. The proposed MIT license covers original software. Cite all upstream datasets used and retain their individual terms and notices. No endorsement is implied. [Docker and local MCP](docs/RUNTIME.md) are optional.

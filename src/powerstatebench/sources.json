@@ -1,0 +1,156 @@
+{
+  "AU": {
+    "-32.50_151.25.json": {
+      "sha256": "a92a32c2d07e36d5cab6a3c23168cf8039b3be0d6fff9320f57cce6387a7d360",
+      "bytes": 961001,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.5&longitude=151.25&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "8daaec1d3579a6cf7028f3d7da6fe5f104d3e4f45bd74aaccd00708c5cdce274"
+    },
+    "-32.75_151.50.json": {
+      "sha256": "3a98f7ddf0b716e5faf4ee8659639818592e3912cdbd2fb85ccce01ea97c90e7",
+      "bytes": 961637,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.75&longitude=151.5&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "8d24f2c9bae197ab8655fad4cdcb65e02fe044bac32f3cd01ef93db32bb0b7d1"
+    },
+    "-32.75_151.75.json": {
+      "sha256": "b95c6065f9ad48dd19e4d55e1ae7ae495b352ff333d1037fb31ec9653297d8b5",
+      "bytes": 962614,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.75&longitude=151.75&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "67652057121bb02eb98b9e3734a0f1db7f6fe5851a6aafc10e0b458aa9dda5db"
+    },
+    "-32.75_152.25.json": {
+      "sha256": "ec0d812928d4b35f74d6da1e5de2e4020f9c5924efab8ee48bc1fdb311411989",
+      "bytes": 964067,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.75&longitude=152.25&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "a69a38332144dcf86c213846ae04708a3962ea185b7207901efe9946c28dffa3"
+    },
+    "-33.00_151.25.json": {
+      "sha256": "2c3ad2742d6d342b9dbeecb5f7126d25ca34bf27e3db38b177f9401cfcc807cd",
+      "bytes": 960822,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.0&longitude=151.25&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "5c3d8013409a52803da943f4695002811169092b89c36b8878acb898e37f5f5f"
+    },
+    "-33.00_151.50.json": {
+      "sha256": "5ad7d1ab594cd2f7897a7f85a99e8a1dc2bd4b66805b61fd29696a3d19e750e0",
+      "bytes": 962802,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.0&longitude=151.5&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "6bc698218257fac8d3614b242b3cce045416aea31cb7541b894a5629e4308708"
+    },
+    "-33.00_151.75.json": {
+      "sha256": "a3ab5d561bec2bd11d536685fd21153355f090e4bffd58869078827c2ef34895",
+      "bytes": 963399,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.0&longitude=151.75&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "1cd7cc026b0937584d827c68df2e18ddc56746fdc079d387b17db8b925bb6d97"
+    },
+    "-33.25_151.50.json": {
+      "sha256": "a6a739eb146293c9a1bd2a1e33543a12408445ed34e1fbb19f28f2dbabcb1076",
+      "bytes": 963130,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.25&longitude=151.5&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "386f9f80007bfa4a66f77cb64d639aaa15fda895373a40e3188723a3bc86ab67"
+    },
+    "-33.50_151.00.json": {
+      "sha256": "d69333449c26537528ff62c8918e3965f3176a32684e5b9adcae88081cc67a34",
+      "bytes": 960900,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.5&longitude=151.0&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "fa082604589e9058ac82259100a4c203899327fb5668933a7587f4c8715704a5"
+    },
+    "-33.50_151.25.json": {
+      "sha256": "3c43382636d657375a0573d13f5e5b00065fbded59f5f7e757120845afc09c3f",
+      "bytes": 962596,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.5&longitude=151.25&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "ded646f5275633dc938c23ebf9b20e5bebf073b026f1c9f7b43d16869a7db16b"
+    },
+    "-33.50_151.50.json": {
+      "sha256": "dac13007beab50dcd176c64b8ed7b292237c89c9c000e05615289850b5b7c54e",
+      "bytes": 963922,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.5&longitude=151.5&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "f33457690f349e65bdebc29a43533c4f7c5ae8ff5b54388a067e9b9286399f68"
+    },
+    "-33.75_151.00.json": {
+      "sha256": "74c4cfa3294b8025458410b8693ccd215163600604196e276adced9416784829",
+      "bytes": 961129,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.75&longitude=151.0&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "526067f0d6e44b35426a9faa5bdfc3cbdf306ca02b4300776c6eb5204a43f85f"
+    },
+    "-33.75_151.25.json": {
+      "sha256": "cdd44b14fcb52982700e14b1b46517b119d2509d4679e1192601d3142f4f8d3f",
+      "bytes": 963458,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.75&longitude=151.25&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "f1fd34acc8f4d52abfb6fdb8334a74012c84a7fd09073d2dc9d9d5cf11aaa046"
+    },
+    "-34.00_151.00.json": {
+      "sha256": "9d1c09628b2ed142303301cabec76e04d75289a4938bd134968015979b8a442b",
+      "bytes": 962084,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-34.0&longitude=151.0&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "1ca61ecc76c5d5611b7ef67073d0344014911ca1ae04e773524f926e6c0c16de"
+    },
+    "-34.00_151.25.json": {
+      "sha256": "eb54ee6508868661813ca7c61f70969b79fa3579b0112c21243f665c6f53f1ef",
+      "bytes": 963668,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-34.0&longitude=151.25&start_date=2010-06-29&end_date=2013-07-01&hourly=temperature_2m,cloud_cover,shortwave_radiation,diffuse_radiation&models=era5&timezone=GMT&cell_selection=nearest&elevation=nan",
+      "weather_sha256": "6deabf419092f7e8ed50b8a09c28a70c0b6de2744d7d37d40ee24c5c2ee2d99c"
+    },
+    "AU.zip": {
+      "sha256": "bcd126677d8c3f6ca3218762e5bcdbf0eb3f60f34f0b6f0e1641951cec7ca41f",
+      "bytes": 287732,
+      "url": "https://download.geonames.org/export/zip/AU.zip"
+    },
+    "solar.zip": {
+      "sha256": "5a766f52b6c8b3b72730380f4422e478934bc94640a4b089dd0e0e3c055c5d82",
+      "bytes": 57038633,
+      "url": "https://pierreh.eu/downloads/Ausgrid_solar_home_data.zip"
+    }
+  },
+  "UK": {
+    "UK1_0.dat": {
+      "bytes": 4359304101,
+      "member": "house_1/mains.dat",
+      "sha256": "35ac692e3b0bdddee08b5d6cecd82768bf06174bb0862f4eba7243eb2df863e0",
+      "archive": "https://dap.ceda.ac.uk/edc/d1/7d78f943-f9fe-413b-af52-1816f9d968b0/data/version_0/ukdale.zip"
+    },
+    "UK1_5.dat": {
+      "bytes": 256038593,
+      "member": "house_1/channel_5.dat",
+      "sha256": "b0331268f9b20b7d86754b9562445931db99fa8882691073af0dab1ded7673d2",
+      "archive": "https://dap.ceda.ac.uk/edc/d1/7d78f943-f9fe-413b-af52-1816f9d968b0/data/version_0/ukdale.zip"
+    },
+    "UK1_6.dat": {
+      "bytes": 258898911,
+      "member": "house_1/channel_6.dat",
+      "sha256": "8341091e14783c00a69657531a7200205d6d9b4e05a5d7b3f0b182c7c529ff3f",
+      "archive": "https://dap.ceda.ac.uk/edc/d1/7d78f943-f9fe-413b-af52-1816f9d968b0/data/version_0/ukdale.zip"
+    },
+    "UK5_0.dat": {
+      "bytes": 390128834,
+      "member": "house_5/mains.dat",
+      "sha256": "84eb19f5dbdf65250ce7663e0d95907baa3699b194e3658e77066872e5bfeb9d",
+      "archive": "https://dap.ceda.ac.uk/edc/d1/7d78f943-f9fe-413b-af52-1816f9d968b0/data/version_0/ukdale.zip"
+    },
+    "UK5_24.dat": {
+      "bytes": 25859873,
+      "member": "house_5/channel_24.dat",
+      "sha256": "e3ecf985a420311fb2d4984c225c39e3cd41a6dbe6d988a9a66ec4f01a4685cf",
+      "archive": "https://dap.ceda.ac.uk/edc/d1/7d78f943-f9fe-413b-af52-1816f9d968b0/data/version_0/ukdale.zip"
+    },
+    "UK5_22.dat": {
+      "bytes": 24250304,
+      "member": "house_5/channel_22.dat",
+      "sha256": "5bbe3a80b89b006aa9ea7a9822e632649d01ba5293107475057067d22fc674c6",
+      "archive": "https://dap.ceda.ac.uk/edc/d1/7d78f943-f9fe-413b-af52-1816f9d968b0/data/version_0/ukdale.zip"
+    }
+  },
+  "C": {
+    "cigre_networks.py": {
+      "sha256": "f0d6a716613fef2cd1238e6a9785d06da42ada70b43e6599cc89d35cf3e999ad",
+      "bytes": 26229,
+      "url": "https://raw.githubusercontent.com/e2nIEE/pandapower/6e05f67ac19ecdaba85c1d395677ac4da344d800/pandapower/networks/cigre_networks.py"
+    }
+  },
+  "D": {
+    "case33bw.m": {
+      "sha256": "b40831eeb444669ae876e2996f0dda9f05cd83e81b314b8dfca51e4890cca95d",
+      "bytes": 4866,
+      "url": "https://raw.githubusercontent.com/MATPOWER/matpower/9766ecf63d9ac49bcc615951ed022305c4f58a6f/data/case33bw.m"
+    }
+  }
+}
