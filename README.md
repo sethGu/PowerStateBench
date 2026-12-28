@@ -36,11 +36,11 @@ powerstatebench list
 
 ## Datasets
 
-| Collection | Hugging Face |
-| --- | --- |
-| Core | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-core/tree/v0.2.0rc1) |
-| Australia | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-australia/tree/v0.2.0rc1) |
-| Urban | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-urban/tree/v0.2.0rc1) |
+| Collection | Hugging Face | Zenodo archive |
+| --- | --- | --- |
+| Core | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-core/tree/v0.2.0rc1) | [10.5281/zenodo.25714189](https://doi.org/10.5281/zenodo.25714189) |
+| Australia | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-australia/tree/v0.2.0rc1) | [10.5281/zenodo.25714219](https://doi.org/10.5281/zenodo.25714219) |
+| Urban | [Files and task views](https://huggingface.co/datasets/gujunquan/powerstatebench-urban/tree/v0.2.0rc1) | [10.5281/zenodo.25714156](https://doi.org/10.5281/zenodo.25714156) |
 
 With the Hugging Face CLI installed, download each complete snapshot into its own folder.
 
@@ -50,6 +50,8 @@ hf download gujunquan/powerstatebench-australia --repo-type dataset --revision v
 hf download gujunquan/powerstatebench-urban --repo-type dataset --revision v0.2.0rc1 --local-dir data/urban
 powerstatebench --data data verify
 ```
+
+The Australian and Urban dataset cards on Hugging Face use absolute license links. Their README checksums reflect this change. Data files match the corresponding versioned archives.
 
 See [release notes](docs/RELEASE.md) for scope and citation. Use the three versioned ZIPs with their verified SHA-256 files, or place the matching complete Parquet folders side by side under data. [Installation commands](docs/BUILD.md) include exact digests. The wheel contains software only.
 
