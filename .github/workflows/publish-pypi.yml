@@ -1,0 +1,61 @@
+name: Publish PowerStateBench 0.2.0rc1 to PyPI
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: powerstatebench-pypi
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'sethGu/PowerStateBench' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - &verified_assets
+        name: Check project availability and verify the two release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=$(curl --silent --show-error --retry 3 --max-time 30 --output /dev/null --write-out '%{http_code}' https://pypi.org/pypi/powerstatebench/json)
+          if [[ "$status" != "404" ]]; then
+            echo "Expected an unregistered project. PyPI returned HTTP $status. Stopping."
+            exit 1
+          fi
+          mkdir dist
+          cd dist
+          base=https://github.com/sethGu/PowerStateBench/releases/download/v0.2.0rc1
+          for file in powerstatebench-0.2.0rc1-py3-none-any.whl powerstatebench-0.2.0rc1.tar.gz; do
+            curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --retry 3 --max-time 90 "$base/$file" --output "$file"
+          done
+          sha256sum --strict --check - <<'SHA256'
+          cb72ac2de81abd519b2d0036c026f4c8a3588c7bd8e583c8dff88ac8b7d9da18  powerstatebench-0.2.0rc1-py3-none-any.whl
+          f23ea3bcfa4b042cc4c7c03509d895550ac77bf1bf08aedefe658ca98b6a1b7c  powerstatebench-0.2.0rc1.tar.gz
+          SHA256
+      - name: Validate distribution metadata and rendering
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/check"
+          "$RUNNER_TEMP/check/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: twine==6.1.0
+          "$RUNNER_TEMP/check/bin/python" -m twine check --strict dist/*
+
+  publish:
+    needs: verify
+    if: github.repository == 'sethGu/PowerStateBench' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - *verified_assets
+      - name: Publish the verified assets through PyPI Trusted Publishing
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: dist/
+          skip-existing: false
+          attestations: true
