@@ -17,6 +17,12 @@ PowerStateBench measures how well a model can identify an electrical state from 
 
 ## Install
 
+Install from [PyPI](https://pypi.org/project/powerstatebench/0.2.0rc1/).
+
+```sh
+python -m pip install powerstatebench==0.2.0rc1
+```
+
 Install the [versioned wheel](https://github.com/sethGu/PowerStateBench/releases/tag/v0.2.0rc1) in a fresh Python 3.10 environment.
 
 ```sh
